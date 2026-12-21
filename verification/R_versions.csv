@@ -1,0 +1,13 @@
+Package,Version
+DESeq2,1.46.0
+Matrix,1.7-3
+R.utils,2.13.0
+data.table,1.17.0
+fgsea,1.36.2
+irlba,2.4.1
+jsonlite,1.9.1
+lme4,1.1-37
+readxl,1.4.5
+sandwich,3.1-1
+survival,3.8-3
+uwot,0.2.5

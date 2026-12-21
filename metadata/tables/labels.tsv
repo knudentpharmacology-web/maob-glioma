@@ -1,0 +1,381 @@
+field	source	condition	label
+source	bulk_idh_maob.R	subset=all patients	Bulk RNA expression
+source	bulk_idh_maob.R	subset=unadjusted	Bulk RNA expression
+source	bulk_idh_maob.R	subset=+ purity	Bulk RNA expression
+source	bulk_idh_maob.R	subset=purity > 0.9 only, + purity	Bulk RNA expression
+source	bulk_idh_maob.R	subset=+ purity, sex, age, grade	Bulk RNA expression
+source	bulk_idh_maob.R	subset=grade 2/3 only	Bulk RNA expression
+source	bulk_idh_maob.R	subset=grade 4 only	Bulk RNA expression
+source	bulk_idh_maob.R	variable=MAOA	Bulk RNA expression
+source	bulk_idh_maob.R	subset=IDH / 1p19q groups	Bulk RNA expression
+source	bulk_idh_maob.R	variable=MAOB vs purity	Tumour purity
+source	bulk_idh_maob.R	analysis=linear model MAOB ~ IDH x purity; estimate = fitted IDH-wt minus IDH-mut	Tumour purity
+source	bulk_idh_maob.R	subset=inferred (methylation-cluster) label, + purity	Methylation clusters
+source	bulk_idh_maob.R	subset=methylation cluster Classic-like	Methylation clusters
+source	bulk_idh_maob.R	subset=methylation cluster Codel	Methylation clusters
+source	bulk_idh_maob.R	subset=methylation cluster G-CIMP-high	Methylation clusters
+source	bulk_idh_maob.R	subset=methylation cluster G-CIMP-low	Methylation clusters
+source	bulk_idh_maob.R	subset=methylation cluster LGm6-GBM	Methylation clusters
+source	bulk_idh_maob.R	subset=methylation cluster Mesenchymal-like	Methylation clusters
+source	bulk_idh_maob.R	subset=methylation cluster PA-like	Methylation clusters
+source	bulk_idh_maob.R	subset=hotspot call only	IDH hotspot calls
+source	bulk_idh_maob.R	subset=hotspot call only, + purity	IDH hotspot calls
+source	bulk_idh_maob.R	variable=MAOB promoter beta vs expression	Promoter methylation
+source	bulk_idh_maob.R	variable=MAOB promoter beta vs purity	Promoter methylation
+source	bulk_idh_maob.R	subset=IDH-mut, male	Promoter methylation
+source	bulk_idh_maob.R	subset=IDH-mut, female	Promoter methylation
+source	bulk_idh_maob.R	subset=IDH-mut, both sexes	Promoter methylation
+source	bulk_idh_maob.R	variable=MAOA promoter beta vs expression	Promoter methylation
+source	bulk_idh_maob.R	variable=MAOA promoter beta vs purity	Promoter methylation
+source	bulk_idh_maob.R	variable=MAOB promoter beta	Promoter methylation
+source	bulk_idh_maob.R	variable=MAOB mRNA	CPTAC by IDH status
+source	bulk_idh_maob.R	variable=MAOB_protein	CPTAC by IDH status
+source	bulk_idh_maob.R	cohort=CPTAC|group_a=IDH-wt	CPTAC by IDH status
+source	bulk_idh_maob.R	variable=MAOA mRNA	CPTAC by IDH status
+source	bulk_idh_maob.R	variable=MAOA_protein	CPTAC by IDH status
+source	bulk_idh_maob.R	variable=MAOA_meth	CPTAC by IDH status
+source	bulk_idh_maob.R	variable=MAOB mRNA vs protein	RNA and protein
+source	bulk_idh_maob.R	variable=MAOA mRNA vs protein	RNA and protein
+source	bulk_idh_maob.R	cohort=CPTAC|group_b=male	Gene-level methylation
+source	bulk_idh_maob.R	variable=MAOB gene-level beta vs mRNA	Gene-level methylation
+source	bulk_idh_maob.R	variable=MAOB gene-level beta vs protein	Gene-level methylation
+source	idh_scrna_maob.R	variable=MAOB+ malignant cells (%), per tumour	Smart-seq2 detection
+source	idh_scrna_maob.R	analysis=detection threshold TPM > 10	Smart-seq2 detection
+source	idh_scrna_maob.R	analysis=depth-adjusted	Smart-seq2 detection
+source	idh_scrna_maob.R	analysis=depth-matched window	Smart-seq2 detection
+source	idh_scrna_maob.R	analysis=top astrocytic-score tertile only	Smart-seq2 detection
+source	idh_scrna_maob.R	analysis=intermediate non-malignant scores excluded	Smart-seq2 detection
+source	idh_scrna_maob.R	analysis=pseudobulk MAOB, log2(TPM + 1)	Smart-seq2 pseudobulk
+source	idh_scrna_maob.R	analysis=pseudobulk MAOA, log2(TPM + 1)	Smart-seq2 pseudobulk
+source	idh_scrna_maob.R	analysis=MAOB/MAOA, linear pseudobulk ratio	Smart-seq2 pseudobulk
+source	idh_scrna_maob.R	group_b=IDH-wt	Cell-level models
+source	idh_scrna_maob.R	subset=control genes	Comparator genes
+source	cna_check_maob.R		Chromosome scores
+source	paper_figures.R (Figure 1E)		Fig. 1e
+source	paper_figures.R (Figure 1D)		Fig. 1d
+source	paper_figures.R (Figure 3E)		Fig. 3e
+source	paper_figures.R (Figure 4D)		Fig. 4d
+source	paper_figures.R (Figure 5B)		Fig. 5b
+source	paper_figures.R (Figure 5C)		Fig. 5c
+source	paper_figures.R (Figure 5D)		Fig. 5d
+source	paper_figures.R	analysis=Spearman	Detection depth
+source	paper_figures.R	group_a=IDH-wt	Expression by grade
+source	paper_figures.R	variable=GSE182109 patients, MAOB+ malignant cells, female vs male	Detection by sex
+source	paper_figures.R	cohort=Smart-seq2	Chromosome scores
+source	paper_figures.R	variable=MAOB	CopyKat and myeloid cells
+source	paper_figures.R	group_a=MAOB	MAOB and MAOA by cell type
+source	paper_figures.R	group_a=Tumours	Cell-state scores
+source	paper_figures.R	group_a=Patients	IDH classification
+source	paper_figures.R (Table S3)		Table S3
+source	grade.py (Figure 5E)		Fig. 5e
+source	paper_figures.R (Figure 4E)		Fig. 4e
+source	alpc.py		Atlas donor comparisons
+source	prepare.py	group_b=IDH-wt	Correlations by IDH status
+source	prepare.py	analysis=Background adjustment (Figure S6B)	Background methylation
+source	prepare.py	analysis=Omit cg	Promoter probe sensitivity
+source	spatial.py (Figure S4B)	subset=Selected regions	Fig. S4b
+source	spatial.py (Figure S4B)	group_a=Glioblastoma	Visium, all eligible spots
+source	spatial.py (Figure S4C)	subset=Selected regions	Fig. S4c
+source	spatial.py (Figure S4C)	group_a=Glioblastoma	Visium, all eligible spots
+source	spatial.py		Spatial correlations
+cohort	GBM_IDHwt		GSE131928
+cohort	IDH_O		GSE70630
+cohort	Zaman atlas		Zaman atlas, whole cells
+analysis	Wilcoxon rank-sum; estimate = Hodges-Lehmann shift a - b		Wilcoxon rank-sum test
+analysis	linear model; estimate = IDH-wt minus IDH-mut		Linear regression
+analysis	linear model; estimate = slope per unit purity		Linear regression
+analysis	linear model MAOB ~ IDH x purity; estimate = slope(IDH-wt) - slope(IDH-mut)		Linear regression with an IDH × purity interaction
+analysis	linear model MAOB ~ IDH x purity; estimate = fitted IDH-wt minus IDH-mut		Linear regression with an IDH × purity interaction
+analysis	median		Descriptive summary
+analysis	partial Spearman correlation given purity		Rank correlation adjusted for purity
+analysis	PRIMARY: MAOB-positive malignant cells (%)		Wilcoxon rank-sum test
+analysis	wt vs astrocytoma only		Wilcoxon rank-sum test
+analysis	wt vs oligodendroglioma only		Wilcoxon rank-sum test
+analysis	detection threshold TPM > 10		Wilcoxon rank-sum test
+analysis	depth-adjusted		Wilcoxon rank-sum test
+analysis	depth-matched window		Wilcoxon rank-sum test
+analysis	top astrocytic-score tertile only		Wilcoxon rank-sum test
+analysis	intermediate non-malignant scores excluded		Wilcoxon rank-sum test
+analysis	pseudobulk MAOB, log2(TPM + 1)		Wilcoxon rank-sum test
+analysis	pseudobulk MAOA, log2(TPM + 1)		Wilcoxon rank-sum test
+analysis	MAOB/MAOA, linear pseudobulk ratio		Wilcoxon rank-sum test
+analysis	GLMM: depth + patient random intercept		Mixed-effects logistic regression with a patient random intercept
+analysis	GLMM: depth + astrocytic score + patient random intercept		Mixed-effects logistic regression with a patient random intercept
+analysis	Wilcoxon rank-sum		Wilcoxon rank-sum test
+analysis	sign test		Paired sign test
+analysis	count		Cell count
+analysis	logistic regression, patient-clustered robust SE		Logistic regression with patient-clustered standard errors
+analysis	two-sided sign test		Two-sided paired sign test
+analysis	log-rank		Log-rank test
+analysis	Spearman		Spearman correlation
+analysis	Grade and bulk MAOB expression		Spearman correlation
+analysis	partial Spearman (rank regression on purity rank and grade)		Rank correlation adjusted for purity and grade
+analysis	RNA chromosome score in non-codeleted tumours		Cells below the 1p/19q threshold
+analysis	Background adjustment (Figure S6B)		Partial rank correlation (Fig. S6b)
+analysis	Exact signed-rank test		Exact paired Wilcoxon signed-rank test
+analysis	Exact rank-sum test		Exact Wilcoxon rank-sum test
+estimate_type	Hodges-Lehmann shift, a minus b (value_a, value_b: medians)		Hodges–Lehmann shift (A − B)
+estimate_type	coefficient of the linear model (see analysis)	analysis=linear model; estimate = IDH-wt minus IDH-mut	Expression difference (A − B)
+estimate_type	coefficient of the linear model (see analysis)	group_a=	Slope per unit of purity
+estimate_type	coefficient of the linear model (see analysis)	subset=interaction	Difference in slopes (A − B)
+estimate_type	coefficient of the linear model (see analysis)	analysis=linear model MAOB ~ IDH x purity; estimate = fitted IDH-wt minus IDH-mut	Fitted difference (A − B)
+estimate_type	Spearman rho		Spearman ρ
+estimate_type	median (value_a)		Median (Value A)
+estimate_type	Partial Spearman rho		Partial Spearman ρ
+estimate_type		source=bulk_idh_maob.R	Partial Spearman ρ
+estimate_type		subset=	Group comparison (P only)
+estimate_type		analysis=Wilcoxon rank-sum	Group comparison (P only)
+estimate_type	Hodges-Lehmann shift, IDH-wt minus IDH-mut (value_a, value_b: medians)	variable=MAOB+ malignant cells (%), per tumour	Hodges–Lehmann shift (A − B, pp)
+estimate_type	Hodges-Lehmann shift, IDH-wt minus IDH-mut (value_a, value_b: medians)	analysis=detection threshold TPM > 10	Hodges–Lehmann shift (A − B, pp)
+estimate_type	Hodges-Lehmann shift, IDH-wt minus IDH-mut (value_a, value_b: medians)	analysis=depth-adjusted	Hodges–Lehmann shift (A − B, pp)
+estimate_type	Hodges-Lehmann shift, IDH-wt minus IDH-mut (value_a, value_b: medians)	analysis=depth-matched window	Hodges–Lehmann shift (A − B, pp)
+estimate_type	Hodges-Lehmann shift, IDH-wt minus IDH-mut (value_a, value_b: medians)	analysis=top astrocytic-score tertile only	Hodges–Lehmann shift (A − B, pp)
+estimate_type	Hodges-Lehmann shift, IDH-wt minus IDH-mut (value_a, value_b: medians)	analysis=intermediate non-malignant scores excluded	Hodges–Lehmann shift (A − B, pp)
+estimate_type	Hodges-Lehmann shift, IDH-wt minus IDH-mut (value_a, value_b: medians)	analysis=pseudobulk MAOB, log2(TPM + 1)	Hodges–Lehmann shift (A − B)
+estimate_type	Hodges-Lehmann shift, IDH-wt minus IDH-mut (value_a, value_b: medians)	analysis=pseudobulk MAOA, log2(TPM + 1)	Hodges–Lehmann shift (A − B)
+estimate_type	Hodges-Lehmann shift, IDH-wt minus IDH-mut (value_a, value_b: medians)	analysis=MAOB/MAOA, linear pseudobulk ratio	Hodges–Lehmann shift (A − B)
+estimate_type	odds ratio of MAOB detection, IDH-mut vs IDH-wt (cell level)		Odds ratio (mutant vs wildtype)
+estimate_type	Hodges-Lehmann shift, wt - mut		Hodges–Lehmann shift (A − B, pp)
+estimate_type	median of per-tumour differences (MAOB+ minus MAOB-); two-sided sign test		Median within-tumour difference (A − B, pp)
+estimate_type	Hodges-Lehmann shift, IDH-wt minus IDH-mut; Wilcoxon rank-sum		Hodges–Lehmann shift (A − B, pp)
+estimate_type	Cells beyond the RNA score threshold (%)	cohort=GBM_IDHwt	Cells above the threshold (%)
+estimate_type	Cells beyond the RNA score threshold (%)	cohort=IDH_O	Cells below the threshold (%)
+estimate_type	see analysis	source=paper_figures.R (Figure 1E)	Log odds ratio (myeloid vs malignant)
+estimate_type	see analysis	analysis=two-sided sign test	Patients with higher detection in malignant cells
+estimate_type	see analysis	analysis=Spearman	Spearman ρ
+estimate_type	see analysis	cohort=GSE131928	Pearson r
+estimate_type	log2(MAOB CPM / MAOA CPM)		log₂(MAOB CPM / MAOA CPM)
+estimate_type	Median Spearman rho		Median Spearman ρ
+estimate_type	Median partial Spearman rho		Median partial Spearman ρ
+estimate_type	Hodges–Lehmann shift, wildtype minus mutant (percentage points)		Hodges–Lehmann shift (A − B, pp)
+estimate_type	Spearman rho, mutant minus wildtype		Difference in Spearman ρ (mutant − wildtype)
+estimate_type	Patient medians in A and B		Group medians across patients
+variable	MAOB	source=bulk_idh_maob.R|cohort=TCGA	MAOB expression (VST)
+variable	MAOB	subset=purity > 0.9 only, + purity	MAOB expression (VST)
+variable	MAOB	subset=inferred (methylation-cluster) label, + purity	MAOB expression (VST)
+variable	MAOB	group_a=	MAOB expression (VST)
+variable	MAOB	subset=hotspot call only	MAOB expression (VST)
+variable	MAOB	subset=hotspot call only, + purity	MAOB expression (VST)
+variable	MAOB	cohort=GLASS	MAOB expression (log₂[TPM + 1])
+variable	MAOB	estimate_type=Spearman rho	Tumour grade vs MAOB expression (VST)
+variable	MAOA	cohort=TCGA	MAOA expression (VST)
+variable	MAOA	cohort=GLASS	MAOA expression (log₂[TPM + 1])
+variable	MAOB promoter beta vs expression		MAOB promoter β vs expression
+variable	MAOB promoter beta vs purity		MAOB promoter β vs purity
+variable	MAOA promoter beta vs expression		MAOA promoter β vs expression
+variable	MAOA promoter beta vs purity		MAOA promoter β vs purity
+variable	MAOB promoter beta		MAOB promoter β
+variable	MAOB_protein		MAO-B protein
+variable	MAOB_meth		MAOB gene-level methylation
+variable	MAOA_protein		MAO-A protein
+variable	MAOA_meth		MAOA gene-level methylation
+variable	MAOB gene-level beta vs mRNA		MAOB gene-level β vs mRNA
+variable	MAOB gene-level beta vs protein		MAOB gene-level β vs protein
+variable	MAOB+ malignant cells (%), per tumour		MAOB-positive malignant cells per tumour (%)
+variable	MAOB+ malignant cells (%, TPM > 10), per tumour		MAOB-positive malignant cells per tumour (%)
+variable	MAOB+ malignant cells (%), depth-adjusted, per tumour		MAOB-positive malignant cells per tumour (%)
+variable	MAOB+ malignant cells (%), depth-matched cells, per tumour		MAOB-positive malignant cells per tumour (%)
+variable	MAOB+ malignant cells (%), top astrocytic-score tertile, per tumour		MAOB-positive malignant cells per tumour (%)
+variable	MAOB+ malignant cells (%), ambiguous cells excluded, per tumour		MAOB-positive malignant cells per tumour (%)
+variable	pseudobulk MAOB, log2(TPM + 1), per tumour		MAOB pseudobulk expression (log₂[TPM + 1])
+variable	pseudobulk MAOA, log2(TPM + 1), per tumour		MAOA pseudobulk expression (log₂[TPM + 1])
+variable	MAOB / MAOA, ratio of linear pseudobulk TPM, per tumour		MAOB/MAOA ratio of pseudobulk TPM
+variable	MAOB detected (yes/no), per malignant cell		MAOB detection in malignant cells
+variable	MAOB+ malignant cells (%), all marker-called malignant cells (same tumours)		MAOB-positive cells among all marker-defined malignant cells per tumour (%)
+variable	Myeloid vs malignant cells, MAOB detected, adjusted for log(genes) and patient		MAOB detection
+variable	Malignant above myeloid cells, per patient (ndGBM)		MAOB detection in malignant and myeloid cells
+variable	IDH-wt vs IDH-mut, TCGA, Male, 1 copy		MAOB expression (VST)
+variable	IDH-wt vs IDH-mut, TCGA, Female, 2 copies		MAOB expression (VST)
+variable	TCGA MAOB promoter methylation, Male, IDH-wt vs IDHmut-non-codel		MAOB promoter methylation (β)
+variable	TCGA MAOB promoter methylation, Male, IDH-wt vs IDHmut-codel		MAOB promoter methylation (β)
+variable	TCGA MAOB promoter methylation, Female, IDH-wt vs IDHmut-non-codel		MAOB promoter methylation (β)
+variable	TCGA MAOB promoter methylation, Female, IDH-wt vs IDHmut-codel		MAOB promoter methylation (β)
+variable	TCGA overall survival, MAOB above vs below the median, TCGA, all patients		Overall survival by MAOB expression
+variable	TCGA overall survival, MAOB above vs below the median, TCGA, IDH-wt		Overall survival by MAOB expression
+variable	TCGA overall survival, MAOB above vs below the median, TCGA, IDH-mut		Overall survival by MAOB expression
+variable	GSE182109 patients, observed vs depth-standardised MAOB detection		Observed vs depth-standardised MAOB detection
+variable	GSE131928 gene sets, NES within-tumour vs decile-centred ranking		NES for within-tumour vs expression-decile-centred rankings
+variable	MAOB, variance-stabilised expression		MAOB expression (VST)
+variable	GSE182109 patients, MAOB+ malignant cells, female vs male		MAOB-positive malignant cells per patient (%)
+variable	MAOB+ malignant cells (%) after applying the relevant RNA score threshold, IDH-wt vs IDHmut-non-codel		MAOB-positive malignant cells per tumour (%)
+variable	MAOB+ malignant cells (%) after applying the relevant RNA score threshold, IDH-wt vs IDHmut-codel		MAOB-positive malignant cells per tumour (%)
+variable	Excluding ALPC		Malignant cells excluding ALPCs
+variable	Upper tertile		Upper tertile of the ten-gene astrocytic score
+variable	MAOB detection		Difference between IDH shifts in MAOB detection
+variable	MAOB vs chromosome 7 minus 10		MAOB vs chromosome 7 minus 10 score
+subset	all patients		All patients
+subset	unadjusted		Unadjusted
+subset	+ purity		Adjusted for purity
+subset	purity > 0.9 only, + purity		Purity > 0.9, adjusted for purity
+subset	+ purity, sex, age, grade		Adjusted for purity, sex, age, grade
+subset	grade 2/3 only		Grades 2–3
+subset	grade 4 only		Grade 4
+subset	IDH / 1p19q groups		IDH and 1p/19q subtype
+subset	IDHwt		IDH-wildtype
+subset	IDHmut-non-codel		IDH-mutant, 1p/19q non-codeleted
+subset	IDHmut-codel		IDH-mutant, 1p/19q codeleted
+subset	interaction		Interaction
+subset	at purity 0.5		At purity 0.5
+subset	at purity 1.0		At purity 1.0
+subset	inferred (methylation-cluster) label, + purity		IDH inferred from methylation cluster, adjusted for purity
+subset	methylation cluster Classic-like		Methylation cluster Classic-like
+subset	methylation cluster Codel		Methylation cluster Codel
+subset	methylation cluster G-CIMP-high		Methylation cluster G-CIMP-high
+subset	methylation cluster G-CIMP-low		Methylation cluster G-CIMP-low
+subset	methylation cluster LGm6-GBM		Methylation cluster LGm6-GBM
+subset	methylation cluster Mesenchymal-like		Methylation cluster Mesenchymal-like
+subset	methylation cluster PA-like		Methylation cluster PA-like
+subset	hotspot call only		Hotspot calls
+subset	hotspot call only, + purity		Hotspot calls, adjusted for purity
+subset	IDH-wt, male		IDH-wildtype, male
+subset	IDH-wt, female		IDH-wildtype, female
+subset	IDH-wt, both sexes		IDH-wildtype, sexes pooled
+subset	IDH-mut, male		IDH-mutant, male
+subset	IDH-mut, female		IDH-mutant, female
+subset	IDH-mut, both sexes		IDH-mutant, sexes pooled
+subset	IDH-wt		IDH-wildtype
+subset	IDH-mut		IDH-mutant
+subset	male		Male
+subset	male, methylation cluster Classic-like		Male, methylation cluster Classic-like
+subset	male, methylation cluster Codel		Male, methylation cluster Codel
+subset	male, methylation cluster G-CIMP-high		Male, methylation cluster G-CIMP-high
+subset	male, methylation cluster G-CIMP-low		Male, methylation cluster G-CIMP-low
+subset	male, methylation cluster LGm6-GBM		Male, methylation cluster LGm6-GBM
+subset	male, methylation cluster Mesenchymal-like		Male, methylation cluster Mesenchymal-like
+subset	male, methylation cluster PA-like		Male, methylation cluster PA-like
+subset	female		Female
+subset	female, methylation cluster Classic-like		Female, methylation cluster Classic-like
+subset	female, methylation cluster Codel		Female, methylation cluster Codel
+subset	female, methylation cluster G-CIMP-high		Female, methylation cluster G-CIMP-high
+subset	female, methylation cluster G-CIMP-low		Female, methylation cluster G-CIMP-low
+subset	female, methylation cluster LGm6-GBM		Female, methylation cluster LGm6-GBM
+subset	female, methylation cluster Mesenchymal-like		Female, methylation cluster Mesenchymal-like
+subset	female, methylation cluster PA-like		Female, methylation cluster PA-like
+subset	all tumours	group_a=IDH-wt	Tumours with IDH classification
+subset	all tumours	group_a=	All tumours with paired RNA and protein data
+subset		analysis=PRIMARY: MAOB-positive malignant cells (%)	Primary comparison
+subset		analysis=wt vs astrocytoma only	Astrocytoma comparator
+subset		analysis=wt vs oligodendroglioma only	Oligodendroglioma comparator
+subset		analysis=detection threshold TPM > 10	TPM > 10
+subset		analysis=depth-adjusted	Adjusted for detection depth
+subset		analysis=depth-matched window	Matched detection depth
+subset		analysis=top astrocytic-score tertile only	Upper tertile of the astrocytic score
+subset		analysis=intermediate non-malignant scores excluded	Intermediate non-malignant scores excluded
+subset		analysis=pseudobulk MAOB, log2(TPM + 1)	Per tumour
+subset		analysis=pseudobulk MAOA, log2(TPM + 1)	Per tumour
+subset		analysis=MAOB/MAOA, linear pseudobulk ratio	Per tumour
+subset		analysis=GLMM: depth + patient random intercept	Standardised log number of detected genes
+subset		analysis=GLMM: depth + astrocytic score + patient random intercept	Standardised log number of detected genes and astrocytic score
+subset		source=paper_figures.R (Figure 1E)	Adjusted for patient and log number of detected genes
+subset		analysis=two-sided sign test	Newly diagnosed glioblastoma
+subset		variable=IDH-wt vs IDH-mut, TCGA, Male, 1 copy	Male, one MAOB copy
+subset		variable=IDH-wt vs IDH-mut, TCGA, Female, 2 copies	Female, two MAOB copies
+subset		variable=TCGA MAOB promoter methylation, Male, IDH-wt vs IDHmut-non-codel	Male
+subset		variable=TCGA MAOB promoter methylation, Male, IDH-wt vs IDHmut-codel	Male
+subset		variable=TCGA MAOB promoter methylation, Female, IDH-wt vs IDHmut-non-codel	Female
+subset		variable=TCGA MAOB promoter methylation, Female, IDH-wt vs IDHmut-codel	Female
+subset		source=paper_figures.R (Figure 5B)	All patients
+subset		source=paper_figures.R (Figure 5C)	IDH-wildtype
+subset		source=paper_figures.R (Figure 5D)	IDH-mutant
+subset		variable=GSE182109 patients, MAOB+ malignant cells, female vs male	All eligible patients
+subset	control genes	variable=MAOB detected (% of malignant cells)	MAOB reference for comparator genes
+subset	control genes	variable=MAOA detected (% of malignant cells)	Comparator genes
+subset	control genes	variable=GFAP detected (% of malignant cells)	Comparator genes
+subset	control genes	variable=LDHA detected (% of malignant cells)	Comparator genes
+subset	control genes	variable=RBP1 detected (% of malignant cells)	Comparator genes
+subset	control genes	variable=ACTB detected (% of malignant cells)	Comparator genes
+subset	Glioblastomas with ≥50% of malignant cells above the chromosome 7 minus 10 threshold		Glioblastomas with ≥10 MAOB-positive cells and ≥50% of malignant cells above the chromosome 7 minus 10 threshold
+subset	Chromosome score sensitivity analysis (Figure S2B)		Chromosome score sensitivity analysis (Fig. S2b)
+subset	RNA chromosome score (Figure S1B)		IDH-wildtype glioblastoma (Fig. S1b)
+subset	RNA chromosome score (Figure S1C)		IDH-mutant oligodendroglioma (Fig. S1c)
+subset	IDH-mut non-codel, male		IDH-mutant, 1p/19q non-codeleted, male
+subset	IDH-mut non-codel, female		IDH-mutant, 1p/19q non-codeleted, female
+subset	IDH-mut codel, male		IDH-mutant, 1p/19q codeleted, male
+subset	IDH-mut codel, female		IDH-mutant, 1p/19q codeleted, female
+subset	Core and periphery	variable=Astrocyte	Tumour periphery
+subset	Given the other five modules		Adjusted for the other five scores
+subset	Given the other five + log(genes per cell)		Adjusted for the other five scores and log number of detected genes per cell
+subset	Eligible per definition		Donors eligible for this comparison
+subset	Eligible for both		Donors eligible for both comparisons
+subset	IDHmut-codel, female		IDH-mutant, 1p/19q codeleted, female
+subset	IDHmut-codel, male		IDH-mutant, 1p/19q codeleted, male
+subset	IDHmut-non-codel, female		IDH-mutant, 1p/19q non-codeleted, female
+subset	IDHmut-non-codel, male		IDH-mutant, 1p/19q non-codeleted, male
+subset	IDHwt, female		IDH-wildtype, female
+subset	IDHwt, male		IDH-wildtype, male
+group_a	IDH-wt		IDH-wildtype
+group_a	IDHwt		IDH-wildtype
+group_a	IDHmut-non-codel		IDH-mutant, 1p/19q non-codeleted
+group_a		source=paper_figures.R (Figure 3E)	IDH-wildtype
+group_a		source=paper_figures.R (Figure 4D)	IDH-wildtype
+group_a		analysis=log-rank	Above the median
+group_a		variable=GSE182109 patients, MAOB+ malignant cells, female vs male	Female
+group_a		cohort=Smart-seq2	IDH-wildtype
+group_a	female		Female
+group_a	IDH-mut		IDH-mutant
+group_a	MAOB+		MAOB-positive
+group_a	Malignant MAOB+		Malignant MAOB-positive
+group_a	Malignant MAOB-		Malignant MAOB-negative
+group_a	Glioma, not called		Glioma, no CopyKat call
+group_b	IDH-mut	cohort=TCGA	IDH-mutant
+group_b	IDH-mut	variable=MAOB	IDH-mutant
+group_b	IDH-mut	estimate_type=coefficient of the linear model (see analysis)	IDH-mutant
+group_b	IDH-mut	cohort=GLASS	IDH-mutant
+group_b	IDH-mut	cohort=CPTAC	IDH1 R132H
+group_b	IDH-mut	analysis=PRIMARY: MAOB-positive malignant cells (%)	IDH-mutant
+group_b	IDH-mut	analysis=wt vs astrocytoma only	IDH-mutant astrocytoma
+group_b	IDH-mut	analysis=wt vs oligodendroglioma only	IDH-mutant oligodendroglioma
+group_b	IDH-mut	analysis=detection threshold TPM > 10	IDH-mutant
+group_b	IDH-mut	analysis=depth-adjusted	IDH-mutant
+group_b	IDH-mut	analysis=depth-matched window	IDH-mutant
+group_b	IDH-mut	analysis=top astrocytic-score tertile only	IDH-mutant
+group_b	IDH-mut	analysis=intermediate non-malignant scores excluded	IDH-mutant
+group_b	IDH-mut	analysis=pseudobulk MAOB, log2(TPM + 1)	IDH-mutant
+group_b	IDH-mut	analysis=pseudobulk MAOA, log2(TPM + 1)	IDH-mutant
+group_b	IDH-mut	analysis=MAOB/MAOA, linear pseudobulk ratio	IDH-mutant
+group_b	IDH-mut	analysis=Wilcoxon rank-sum	IDH-mutant
+group_b	IDH-mut	source=alpc.py	IDH-mutant
+group_b	IDHmut-non-codel		IDH-mutant, 1p/19q non-codeleted
+group_b	IDHmut-codel		IDH-mutant, 1p/19q codeleted
+group_b		source=paper_figures.R (Figure 3E)	IDH-mutant
+group_b		variable=TCGA MAOB promoter methylation, Male, IDH-wt vs IDHmut-non-codel	IDH-mutant, 1p/19q non-codeleted
+group_b		variable=TCGA MAOB promoter methylation, Male, IDH-wt vs IDHmut-codel	IDH-mutant, 1p/19q codeleted
+group_b		variable=TCGA MAOB promoter methylation, Female, IDH-wt vs IDHmut-non-codel	IDH-mutant, 1p/19q non-codeleted
+group_b		variable=TCGA MAOB promoter methylation, Female, IDH-wt vs IDHmut-codel	IDH-mutant, 1p/19q codeleted
+group_b		analysis=log-rank	At or below the median
+group_b		variable=GSE182109 patients, MAOB+ malignant cells, female vs male	Male
+group_b		variable=MAOB+ malignant cells (%) after applying the relevant RNA score threshold, IDH-wt vs IDHmut-non-codel	IDH-mutant astrocytoma
+group_b		variable=MAOB+ malignant cells (%) after applying the relevant RNA score threshold, IDH-wt vs IDHmut-codel	IDH-mutant oligodendroglioma
+group_b	male		Male
+group_b	IDH-wt		IDH-wildtype
+group_b	MAOB-		MAOB-negative
+note		subset=IDH-wt, both sexes	Pooled estimate for reference. Results for this X-linked locus are interpreted within sex.
+note		subset=IDH-mut, both sexes	Pooled estimate for reference. Results for this X-linked locus are interpreted within sex.
+note		variable=MAOB mRNA vs protein	Includes the tumour with IDH1 R222C excluded from the IDH comparisons.
+note		variable=MAOA mRNA vs protein	Includes the tumour with IDH1 R222C excluded from the IDH comparisons.
+note		variable=MAOB detected (% of malignant cells)	The primary MAOB estimate is shown again for comparison with the other genes.
+note	n: tumours; the model is fitted on malignant cells		Sample sizes count tumours. The model uses individual malignant cells.
+note	Three tied pairs omitted from the sign test.		The same 16 tumours contributed both groups. The sign test excluded three ties.
+note	n: 8 patients		Eight patients had ≥30 cells of each type.
+note	Group sizes	source=paper_figures.R (Figure 3E)	The mutant group includes both 1p/19q subtypes. Holm adjustment covers two comparisons.
+note	Group sizes	source=paper_figures.R (Figure 4D)	Each sex was analysed separately. Holm adjustment covers four comparisons.
+note	Group sizes	analysis=log-rank	The log-rank test compares survival curves at the median for this group. Table S4 reports Cox estimates for continuous expression.
+note	Group sizes	cohort=GSE182109	P value for the comparison by sex. No effect estimate is tabulated.
+note	Group sizes	variable=MAOB+ malignant cells (%) after applying the relevant RNA score threshold, IDH-wt vs IDHmut-non-codel	The test includes all marker-defined malignant cells in astrocytomas. No effect estimate is tabulated.
+note	Group sizes	variable=MAOB+ malignant cells (%) after applying the relevant RNA score threshold, IDH-wt vs IDHmut-codel	Chromosome score thresholds were applied to both groups. No effect estimate is tabulated.
+note	n: 15 patients		15 patients.
+note	n: 65 gene sets		65 gene sets.
+note	Exploratory. Pointwise 95% percentile CI, 10000/10000 valid patient bootstraps. Grade 4 coincides with TCGA-GBM.		Exploratory. Pointwise 95% percentile CI, 10,000 patient bootstrap samples. Grade 4 coincides with TCGA-GBM.
+note	Exploratory. Pointwise 95% percentile CI, 10000/10000 valid patient bootstraps. TCGA-LGG only.		Exploratory. Pointwise 95% percentile CI, 10,000 patient bootstrap samples. TCGA-LGG only.
+note	Known molecular class required. Holm correction across three grades.		Molecular subtype was required. Holm adjustment covers the three grade-specific comparisons.
+note	value_a is the number of cells below the threshold across 10 tumours. An RNA score below the threshold does not establish codeletion.		Value A counts cells below the threshold across ten tumours. A low RNA score alone does not establish codeletion.
+note	n_a is the shared number of cells. Values A and B are detection percentages.		Both genes were measured in the same cells. Values A and B are detection rates (%).
+note	n_a is the shared number of cells. Values A and B are detection percentages. The ratio is undefined as MAOA was undetectable.		Both genes were measured in the same cells. Values A and B are detection rates (%). The ratio is undefined as MAOA was undetectable.
+note	value_a is the number of positive correlations.		Value A counts tumours with a positive correlation.
+note	Both estimates use 18 wildtype and 9 mutant donors. Paired 95% bootstrap interval from 20,000 resamples.		Values A and B are shifts in the same 18 wildtype and nine mutant donors. Paired 95% CI from 20,000 bootstrap resamples.
+note	value_a is the number of concordant assignments.		Value A counts concordant assignments.
+note	Adjusted for purity, grade and background methylation across 5,000 probes. Nominal P.		Adjusted for purity, grade and mean methylation across 5,000 background probes. P values are unadjusted for multiple testing.
+note	Adjusted for purity and grade. Nominal P.		Adjusted for purity and grade. P values are unadjusted for multiple testing.
+note	Same five patients, two regions. Nominal two-sided P.		Paired comparison of high- and low-scoring spots in the same five patients. Two-sided P is unadjusted.
+note	Holm correction over three diagnoses for this denominator and spot selection.		Holm correction for three diagnoses for this denominator and spot selection.
+note	Descriptive. Sections from 5 patients. value_a counts positive correlations.		Eleven sections from five patients. Value A counts sections with a positive correlation.

@@ -1,0 +1,5 @@
+Table S1	Data set	Accession or source	Reference	Assay	Samples analysed	Figures
+Table S2	Analysis or figure	Cohort	Method	Measure	Variable	Subset or adjustment	Group A	Group B	n (A)	n (B)	Value A	Value B	Estimate	95% CI lower	95% CI upper	P	Holm-adjusted P	Notes
+Table S2b	Assay	Comparison family	Analysis group	Gene	Comparator	n (wt)	n (mut)	Profiles (wt)	Profiles (mut)	Median wt (%)	Median mut (%)	HL shift (pp)	95% CI lower (pp)	95% CI upper (pp)	U (wt)	Two-sided P	Holm-adjusted P	Lower central difference (pp)	Upper central difference (pp)
+Table S3	Gene set	Genes (n)	ES	NES	P	Adjusted P	Leading-edge genes	Tumours (n)	Tumours with NES > 0	NES, expression-adjusted	Adjusted P, expression-adjusted	NES, pooled cells	Adjusted P, pooled cells	Prespecified (1 = yes, 0 = no)	Tumours with concordant NES sign
+Table S4	Cohort	Endpoint	Gene	Study population	Adjustment and stratification	Patients	Events	HR per SD	HR ratio (GLASS / TCGA)	95% CI lower	95% CI upper	P	Holm-adjusted P	PH test P	Notes
