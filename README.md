@@ -1,6 +1,6 @@
 # MAOB in diffuse glioma
 
-Analysis code for *MAOB expression varies with malignant cell state in glioblastoma and correlates inversely with promoter methylation in IDH-mutant gliomas*.
+Analysis code for *MAOB expression varies by cell state and IDH status in diffuse gliomas*.
 
 ## Environment
 
