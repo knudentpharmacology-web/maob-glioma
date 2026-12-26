@@ -33,7 +33,7 @@ def update_labels():
                     "18 patients (11 newly diagnosed and 5 recurrent glioblastomas, 1 grade 2 IDH-mutant astrocytoma and 1 grade 2 IDH-mutant oligodendroglioma). 201,893 cells overall, including 94,357 from newly diagnosed glioblastomas."
                 )
                 row["Assay"] = (
-                    "scRNA-seq, 10x Genomics 3′ v2/v3. GEO counts matched to SCP1985 cell types, UMAP and CopyKat calls by sample and barcode."
+                    "scRNA-seq, 10x Genomics 3′ (V1 or V3). GEO counts matched to SCP1985 cell types, UMAP and CopyKAT calls by sample and barcode."
                 )
                 row["Figures"] = "1A–E, 2A, S1, S2A–C, S3A, S3B, S4D, S6B"
 

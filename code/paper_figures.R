@@ -459,7 +459,7 @@ table_s1 <- function() {
                               uniqueN(FD$A_cells$patient), fmt_n(nrow(FD$A_cells))),
          "1C; 2A; S3A, S3B"),
     list("GSE182109", "GEO; Single Cell Portal SCP1985", "Abdelfattah et al., Nat Commun 2022",
-         "scRNA-seq, 10x Genomics 3' v2/v3; authors' cell types, UMAP and CopyKat calls",
+         "scRNA-seq, 10x Genomics 3' (V1 or V3); authors' cell types, UMAP and CopyKAT calls",
          sprintf("%d patients (ndGBM %d, rGBM %d, LGG %d), %s cells; ndGBM %s cells",
                               uniqueN(FD$B_cells$patient), uniqueN(FD$B_cells$patient[FD$B_cells$type == "GBM"]),
                               uniqueN(FD$B_cells$patient[FD$B_cells$type == "Recurrent GBM"]),

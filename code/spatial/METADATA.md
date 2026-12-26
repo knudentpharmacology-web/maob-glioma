@@ -6,7 +6,17 @@ The section manifest contains 31 sections from 20 patients. The analysis uses th
 
 The 13 glioblastoma entries in [GSE237183](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE237183) form five groups by GEO sample title. MGH258 appears once, ZH881 five times, ZH916 three times, ZH1007 twice and ZH1019 twice. We retained GEO region annotations. The MGH258 region is unannotated in GEO.
 
-[Greenwald et al., Cell 2024](https://doi.org/10.1016/j.cell.2024.03.029) profiled multiple regions of the same glioblastoma. We grouped specimens by the GEO title prefix. The earlier [Table S1, page 2](https://ars.els-cdn.com/content/image/1-s2.0-S0092867424003209-mmc1.pdf) uses the same Patient-ID field for the ZH1007 and ZH1019 rows despite the distinct sample prefixes. The five groups agree with the five combinations of regions recorded for the corresponding series of 13 samples in the later cohort table (Hoefflin et al., Table S1, previous cohort, GBM14–GBM26).
+[Greenwald et al., Cell 2024](https://doi.org/10.1016/j.cell.2024.03.029) profiled multiple regions of the same glioblastoma. We grouped specimens by the GEO title prefix. The earlier [Table S1, page 2](https://ars.els-cdn.com/content/image/1-s2.0-S0092867424003209-mmc1.pdf) uses the same Patient-ID field for the ZH1007 and ZH1019 rows despite the distinct sample prefixes. We retained separate groups because the two sets of rows differ in age, tumour site and MGMT status. The regional profiles, ages, sites and sex of the five groups are consistent with the following records in the previous cohort of [Hoefflin et al., Table S1, page 12](https://ars.els-cdn.com/content/image/1-s2.0-S153561082600382X-mmc1.pdf).
+
+| GSE237183 prefix | Inferred patient in Hoefflin Table S1 | Consistent sample IDs | Visium sections |
+| --- | --- | --- | --- |
+| MGH258 | P34 | GBM01 | 1 |
+| ZH881 | P33 | GBM19 to GBM23 | 5 |
+| ZH916 | P50 | GBM24 to GBM26 | 3 |
+| ZH1007 | P48 | GBM15 and GBM16 | 2 |
+| ZH1019 | P49 | GBM17 and GBM18 | 2 |
+
+This is a cross-study comparison of patient and region profiles. Neither publication supplies a direct barcode crosswalk between the two naming schemes. The three bulk specimens from ZH881 are compared as a group. GBM14 does not match MGH258. The latter is consistent with GBM01, labelled bulk in the original publication. We did not impute the missing region in GEO.
 
 ## IDH-mutant glioma
 
